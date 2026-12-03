@@ -11,7 +11,7 @@ class VatTuAdapter (
     private val danhSach: List<VatTu>,
     private val onItemClick: (VatTu) -> Unit
 ) : RecyclerView.Adapter<VatTuAdapter.VatTuViewHolder>() {
-    class VatTuViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+    public final class VatTuViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val txtMaVatTu: TextView = itemView.findViewsById(R.id.txtMaVatTu)
         val txtTenVatTu: TextView = itemView.findViewsById(R.id.txtTenVatTu)
         val txtTonDau: TextView = itemView.findViewsById(R.id.txtTonDau)
