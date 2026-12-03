@@ -10,7 +10,7 @@ import android.R
 class VatTuAdapter (
     private val danhSach: List<VatTu>,
     private val onItemClick: (VatTu) -> Unit
-) : RecyclerView.Adapter<VatTuAdapter.VatTuViewHolder>() {
+) /* : RecyclerView.Adapter<VatTuAdapter.VatTuViewHolder>() {
     class VatTuViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val txtMaVatTu: TextView = itemView.findViewsById(R.id.txtMaVatTu)
         val txtTenVatTu: TextView = itemView.findViewsById(R.id.txtTenVatTu)
@@ -36,4 +36,4 @@ class VatTuAdapter (
         holder.txtNhomPhanLoai.text = vatTu.nhomPhanLoai_2342
         holder.itemView.setOnClickListener {  }
     }
-}
+} */
